@@ -1,0 +1,8 @@
+## Información del grupo
+
+* Nº: 15
+* Nombre: MMM
+## Integrantes:
+* Molina Mauro ([molinamauro2@gmail.com](molinamauro2@gmail.com))
+* Milla Andrés ([andressmilla@gmail.com](andressmilla@gmail.com))
+* Mandarino Leonel ([leonelmandarino@gmail.com](leonelmandarino@gmail.com))
