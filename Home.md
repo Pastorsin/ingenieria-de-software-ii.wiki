@@ -1,7 +1,7 @@
 ## Información del grupo
 
 * Nº: 15
-* Nombre: MMM
+* Nombre: MMM Development
 
 ## Integrantes:
 * Molina Mauro ([molinamauro2@gmail.com](molinamauro2@gmail.com))
