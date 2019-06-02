@@ -12,6 +12,10 @@
 ## Segunda entrega
 * PGP:
     * [Revisión 1](https://drive.google.com/open?id=10kBaxmKAy7NX-8aINZ6gsTjcvmafSbFUHNI_6L2ZnUM)
+    * [Revisión 2](https://drive.google.com/open?id=11Mza6vQt5SkUBty3b5RuRV5uIdLTQB5FMFB8_OCrJG4)
+
 * Modelo de Datos:
     * [Revisión 1](https://drive.google.com/open?id=1IB3A04XB81JMw1WOfVfass-zWijq4b2LPYGjTtDT4oc)
+    * [Revisión 2](https://drive.google.com/open?id=1PIlWDXSR_9BjbzxIOSM3PSDVtZHEq8TPEriKZi7R8v8)
+
 
