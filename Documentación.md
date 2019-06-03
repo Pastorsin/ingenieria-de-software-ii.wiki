@@ -18,4 +18,7 @@
     * [Revisión 1](https://drive.google.com/open?id=1IB3A04XB81JMw1WOfVfass-zWijq4b2LPYGjTtDT4oc)
     * [Revisión 2](https://drive.google.com/open?id=1PIlWDXSR_9BjbzxIOSM3PSDVtZHEq8TPEriKZi7R8v8)
 
+## Extras
 
+* DTE:
+    * [DTE](https://drive.google.com/open?id=10F1N_mzHZTzFJNGV6i5S5qLLJqTktmG_)
